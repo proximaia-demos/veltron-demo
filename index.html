@@ -31,7 +31,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--white);font-family:var(--font-b);overflow-x:hidden;line-height:1.5}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--font-d);line-height:1.05;letter-spacing:-.01em}
 .wrap{width:min(1120px,92vw);margin:0 auto}
@@ -57,7 +57,7 @@ header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(14px);backg
 .scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(61,139,255,.03) 3px 4px);pointer-events:none;animation:scanmove 8s linear infinite}
 @keyframes scanmove{to{transform:translateY(4px)}}
 .hero-in{position:relative;z-index:2;text-align:center}
-.hero-logo{width:min(150px,34vw);border-radius:50%;margin:0 auto 22px;box-shadow:0 0 0 3px rgba(61,139,255,.55),0 0 60px rgba(61,139,255,.35);animation:pop .9s cubic-bezier(.2,1.4,.4,1) both}
+.hero-logo{width:min(210px,44vw);border-radius:50%;margin:0 auto 22px;box-shadow:0 0 0 3px rgba(61,139,255,.55),0 0 60px rgba(61,139,255,.35);animation:pop .9s cubic-bezier(.2,1.4,.4,1) both}
 @keyframes pop{from{opacity:0;transform:scale(.8) translateY(24px)}to{opacity:1;transform:none}}
 #hero h1{font-size:clamp(30px,6vw,64px);font-weight:900;text-transform:uppercase;max-width:20ch;margin:0 auto 14px;animation:rise .9s .2s both}
 #hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue-g),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
