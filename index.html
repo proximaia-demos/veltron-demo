@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veltron | Motos Elétricas em Campo Grande, RJ</title>
+<meta name="description" content="Veltron Motos Elétricas em Campo Grande, Rio de Janeiro. Tank M15, Tank M10 e outros modelos. Boleto em até 36x. Chame no WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://proximaia-demos.github.io/veltron-demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Veltron | Motos Elétricas em Campo Grande, RJ">
+<meta property="og:description" content="Chega de gastar com gasolina. Tank M15, Tank M10 e mais. Boleto em até 36x.">
+<meta property="og:url" content="https://proximaia-demos.github.io/veltron-demo/">
+<meta property="og:image" content="https://proximaia-demos.github.io/veltron-demo/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Veltron Motos Elétricas","description":"Loja de motos elétricas em Campo Grande, Rio de Janeiro.","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"},"sameAs":["https://www.instagram.com/veltronbr/"]}
+</script>
+<style>
+:root{
+  --bg:#04060C; --bg2:#081226; --blue:#3D8BFF; --blue-g:#6FB2FF; --cyan:#37E0FF;
+  --white:#F2F7FF; --grey:#8FA1C4; --line:rgba(242,247,255,.12);
+  --font-d:'Unbounded',system-ui,sans-serif; --font-b:'Space Grotesk',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:var(--font-b);overflow-x:hidden;line-height:1.5}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--font-d);line-height:1.05;letter-spacing:-.01em}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.tag{display:inline-block;font:700 10.5px/1 var(--font-d);letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(55,224,255,.4);border-radius:999px;padding:8px 14px;background:rgba(55,224,255,.07)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 15px/1 var(--font-d);padding:16px 26px;border-radius:14px;transition:transform .25s,box-shadow .25s;will-change:transform}
+.btn svg{flex:none}
+.btn-wa{background:linear-gradient(135deg,var(--blue),var(--cyan));color:#04060C;box-shadow:0 10px 30px rgba(61,139,255,.35)}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 16px 44px rgba(61,139,255,.55)}
+.btn-ghost{border:1px solid var(--line);color:var(--white)}
+.btn-ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.illus{font:400 10.5px/1.4 var(--font-b);color:var(--grey)}
+
+header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(14px);background:rgba(4,6,12,.55);border-bottom:1px solid var(--line)}
+.hd{width:min(1120px,92vw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+.hd img{height:52px;width:auto;border-radius:50%}
+.hd .btn{padding:12px 18px;font-size:13px}
+
+/* hero: gallery scroll animation */
+#hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:120px 0 40px}
+#hero::before{content:"";position:absolute;inset:-20%;background:
+  radial-gradient(55% 45% at 80% 10%,rgba(61,139,255,.24),transparent 60%),
+  radial-gradient(45% 40% at 10% 90%,rgba(55,224,255,.14),transparent 65%);}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(61,139,255,.03) 3px 4px);pointer-events:none;animation:scanmove 8s linear infinite}
+@keyframes scanmove{to{transform:translateY(4px)}}
+.hero-in{position:relative;z-index:2;text-align:center}
+.hero-logo{width:min(150px,34vw);border-radius:50%;margin:0 auto 22px;box-shadow:0 0 0 3px rgba(61,139,255,.55),0 0 60px rgba(61,139,255,.35);animation:pop .9s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.8) translateY(24px)}to{opacity:1;transform:none}}
+#hero h1{font-size:clamp(30px,6vw,64px);font-weight:900;text-transform:uppercase;max-width:20ch;margin:0 auto 14px;animation:rise .9s .2s both}
+#hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue-g),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.hero-sub{color:var(--grey);font-size:clamp(15px,2.3vw,18px);max-width:44ch;margin:0 auto;animation:rise .9s .35s both}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:26px 0 40px;animation:rise .9s .5s both}
+.gallery{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;width:min(1000px,92vw);margin:0 auto}
+.gcell{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.5);will-change:transform;animation:rise 1s .6s both}
+.gcell:nth-child(2){animation-delay:.75s}
+.gcell:nth-child(3){animation-delay:.9s}
+.gcell img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.scroll-hint{position:absolute;left:50%;bottom:16px;translate:-50% 0;color:var(--grey);font:700 10px var(--font-d);letter-spacing:.3em;text-transform:uppercase;animation:hint 2s ease-in-out infinite}
+@keyframes hint{0%,100%{transform:translateY(0);opacity:.6}50%{transform:translateY(8px);opacity:1}}
+
+section{position:relative;padding:110px 0}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.sec-h h2{font-size:clamp(26px,4.4vw,46px);font-weight:900;text-transform:uppercase}
+.sec-h h2 span{color:var(--cyan)}
+.sec-h p{color:var(--grey);max-width:42ch}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .7s cubic-bezier(.2,1,.3,1),transform .7s cubic-bezier(.2,1,.3,1)}
+.reveal.vis{opacity:1;transform:none}
+
+/* models */
+#modelos{background:linear-gradient(180deg,var(--bg),var(--bg2) 55%,var(--bg))}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:rgba(8,18,38,.6);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-8px);border-color:rgba(55,224,255,.5)}
+.card .ph{aspect-ratio:4/5;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;object-position:center 28%;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .in{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:22px;font-weight:700;text-transform:uppercase}
+.card h3 span{color:var(--cyan)}
+.specs{list-style:none;display:grid;gap:8px;color:var(--grey);font-size:14.5px;margin:4px 0 8px}
+.specs li{display:flex;gap:9px;align-items:flex-start}
+.specs li b{color:var(--white);font-weight:600}
+.card .btn{margin-top:auto;justify-content:center}
+
+/* customers */
+#clientes{overflow:hidden;padding-bottom:130px}
+.marquee{position:relative;display:flex;gap:18px;width:max-content;animation:mq 32s linear infinite}
+.marquee:hover{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq-it{position:relative;width:min(240px,58vw);border-radius:18px;overflow:hidden;border:1px solid var(--line);flex:none}
+.mq-it img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.mq-it figcaption{position:absolute;inset:auto 0 0;padding:26px 10px 10px;font:600 10px var(--font-b);letter-spacing:.05em;color:#fff;background:linear-gradient(transparent,rgba(4,6,12,.92));text-align:center}
+
+/* why */
+#por-que{background:var(--bg2)}
+.whys{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why{background:rgba(4,6,12,.6);border:1px solid var(--line);border-radius:20px;padding:28px 26px;transition:transform .3s,border-color .3s}
+.why:hover{transform:translateY(-6px);border-color:rgba(55,224,255,.4)}
+.why b{display:block;font:700 17px var(--font-d);margin:14px 0 8px;text-transform:uppercase}
+.why p{color:var(--grey);font-size:14.5px}
+.why .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:rgba(61,139,255,.12);border:1px solid rgba(61,139,255,.45)}
+
+/* contact */
+#contato{text-align:center;background:radial-gradient(60% 70% at 50% 0%,rgba(61,139,255,.16),transparent 65%)}
+#contato h2{font-size:clamp(28px,5vw,56px);font-weight:900;text-transform:uppercase}
+#contato h2 span{color:var(--cyan)}
+#contato .addr{color:var(--grey);margin:16px auto 8px;max-width:46ch}
+#contato .addr b{color:var(--white)}
+.ct-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+
+footer{border-top:1px solid var(--line);padding:44px 0 120px;background:var(--bg)}
+.ft{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ft img{height:54px;border-radius:50%}
+.ft .soc{display:flex;gap:12px}
+.ft .soc a{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;transition:border-color .3s,background .3s}
+.ft .soc a:hover{border-color:var(--cyan);background:rgba(55,224,255,.12)}
+.ft small{display:block;color:var(--grey);font-size:11.5px;margin-top:18px;line-height:1.7}
+.ft .demo{display:block;color:var(--white);font:700 13px var(--font-d);letter-spacing:.06em;margin-top:8px}
+
+#ck{position:fixed;z-index:90;left:50%;bottom:16px;transform:translate(-50%,140%);width:min(560px,92vw);background:rgba(8,18,38,.96);border:1px solid var(--line);border-radius:18px;padding:18px 20px;backdrop-filter:blur(12px);transition:transform .5s cubic-bezier(.2,1,.3,1)}
+#ck.show{transform:translate(-50%,0)}
+#ck p{font-size:13px;color:var(--grey);margin-bottom:12px}
+#ck p b{color:var(--white)}
+#ck .row{display:flex;gap:10px}
+#ck button{flex:1;font:700 13px var(--font-d);padding:12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--white);cursor:pointer}
+#ck button.ok{background:linear-gradient(135deg,var(--blue),var(--cyan));border:0;color:#04060C}
+
+@media (max-width:860px){
+  .cards{grid-template-columns:1fr}
+  .whys{grid-template-columns:1fr}
+  section{padding:80px 0}
+  .hd .btn span{display:none}
+  .hd .btn{padding:12px 14px}
+  .gallery{gap:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd">
+    <a href="#hero" aria-label="Veltron - início"><img src="img/logo.png" alt="Veltron Motos Elétricas" width="512" height="512"></a>
+    <a class="btn btn-wa" href="https://wa.me/message/3UIOVWXGBMXII1" target="_blank" rel="noopener">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+      <span>Chamar no WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<!-- ABERTURA -->
+<div id="hero">
+  <div class="scan" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <img class="hero-logo" src="img/logo.png" alt="Logo Veltron - letra V metálica em círculo azul neon" width="512" height="512" fetchpriority="high">
+    <h1>Chega de gastar com <em>gasolina</em></h1>
+    <p class="hero-sub">A Veltron é a loja de motos elétricas de Campo Grande. Mais economia e liberdade no seu dia a dia, com boleto em até 36x.</p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/message/3UIOVWXGBMXII1" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        Chamar no WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#modelos">Ver os modelos</a>
+    </div>
+  </div>
+  <div class="gallery" id="gallery">
+    <div class="gcell" data-speed="0.10"><img src="img/m15-1.webp" alt="Tank M15 cinza, moto elétrica da Veltron" width="768" height="960" fetchpriority="high"></div>
+    <div class="gcell" data-speed="0.22"><img src="img/m10-1.webp" alt="Tank M10 branca, moto elétrica da Veltron" width="768" height="960" fetchpriority="high"></div>
+    <div class="gcell" data-speed="0.14"><img src="img/m15-2.webp" alt="Detalhe da Tank M15, foto publicada pela loja" width="768" height="960" loading="lazy"></div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">Deslize</div>
+</div>
+
+<!-- MODELOS -->
+<section id="modelos">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <h2>Modelos que a loja <span>apresenta</span></h2>
+      <p>Postados pela Veltron no Instagram. Consulta de disponibilidade direto no WhatsApp.</p>
+    </div>
+    <div class="cards reveal">
+      <article class="card">
+        <div class="ph"><img src="img/m15-1.webp" alt="Tank M15 cinza com proteção tubular" width="768" height="960" loading="lazy"></div>
+        <div class="in">
+          <span class="tag">Design esportivo</span>
+          <h3>Tank <span>M15</span></h3>
+          <ul class="specs">
+            <li>▪ <span><b>Carenagem cinza</b> com detalhes em preto e farol em LED</span></li>
+            <li>▪ <span><b>Painel digital</b> e proteção tubular dianteira e lateral</span></li>
+            <li>▪ <span><b>Banco alongado</b>, bagageiro traseiro reforçado e descanso central</span></li>
+            <li>▪ <span><b>Garantia de 3 meses:</b> motor, bateria e módulo (informado pela loja)</span></li>
+          </ul>
+          <p class="illus">Foto publicada pela loja no Instagram, com edição de fundo.</p>
+          <a class="btn btn-wa" href="https://wa.me/message/3UIOVWXGBMXII1" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+            Consultar a M15
+          </a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="img/m10-1.webp" alt="Tank M10 branca" width="768" height="960" loading="lazy"></div>
+        <div class="in">
+          <span class="tag">Linha Tank</span>
+          <h3>Tank <span>M10</span></h3>
+          <ul class="specs">
+            <li>▪ <span><b>Visual clean</b> na cor branca, estilo scooter grande</span></li>
+            <li>▪ <span><b>Elétrica:</b> economia todos os dias, sem posto de gasolina</span></li>
+            <li>▪ <span><b>Boleto em até 36x</b> direto com a loja</span></li>
+          </ul>
+          <p class="illus">Foto publicada pela loja no Instagram, com edição de fundo.</p>
+          <a class="btn btn-wa" href="https://wa.me/message/3UIOVWXGBMXII1" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+            Consultar a M10
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section id="clientes">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <h2>Quem comprou, <span>recomenda</span></h2>
+      <p>Clientes e entregas reais, publicados pela Veltron no Instagram.</p>
+    </div>
+  </div>
+  <div class="marquee reveal" id="mq">
+    <figure class="mq-it"><img src="img/c1.webp" alt="Família de clientes Veltron com a moto nova" width="600" height="800" loading="lazy"><figcaption>Foto publicada pela loja no Instagram</figcaption></figure>
+    <figure class="mq-it"><img src="img/c2.webp" alt="Cliente Veltron com a scooter vermelha" width="600" height="800" loading="lazy"><figcaption>Foto publicada pela loja no Instagram</figcaption></figure>
+    <figure class="mq-it"><img src="img/c3.webp" alt="Entrega de moto elétrica Veltron" width="600" height="800" loading="lazy"><figcaption>Foto publicada pela loja no Instagram</figcaption></figure>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="por-que">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <h2>Por que a <span>Veltron</span></h2>
+    </div>
+    <div class="whys reveal">
+      <div class="why">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#37E0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg></div>
+        <b>Boleto em até 36x</b>
+        <p>Sem cartão? Sem problema. A loja parcela no boleto em até 36x para caber no seu bolso.</p>
+      </div>
+      <div class="why">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#37E0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <b>Entrega e entrega técnica</b>
+        <p>A Veltron entrega sua moto e acompanha você depois da compra, com suporte da loja.</p>
+      </div>
+      <div class="why">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#37E0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+        <b>Economia de verdade</b>
+        <p>Moto elétrica é recarga na tomada, não tanque de gasolina. O bolso sente a diferença no primeiro mês.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="wrap reveal">
+    <h2>Sua próxima moto é <span>elétrica</span></h2>
+    <p class="addr"><b>Campo Grande</b> · Rio de Janeiro - RJ</p>
+    <p class="addr">Endereço e horários, direto com a equipe no WhatsApp.</p>
+    <div class="ct-row">
+      <a class="btn btn-wa" href="https://wa.me/message/3UIOVWXGBMXII1" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        Falar com a loja
+      </a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/veltronbr/" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor" stroke="none"/></svg>
+        @veltronbr
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <img src="img/logo.png" alt="Veltron" width="512" height="512" loading="lazy">
+      <div class="soc">
+        <a href="https://wa.me/message/3UIOVWXGBMXII1" target="_blank" rel="noopener" aria-label="WhatsApp da Veltron">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#37E0FF" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        </a>
+        <a href="https://www.instagram.com/veltronbr/" target="_blank" rel="noopener" aria-label="Instagram da Veltron">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#37E0FF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.3" fill="#37E0FF" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+    <small>Veltron Motos Elétricas · Campo Grande, Rio de Janeiro - RJ. WhatsApp da loja divulgado no Instagram oficial.<br>
+    Fotos de produtos e de clientes publicadas pela própria loja no Instagram, com edição de fundo nas fotos de produto.</small>
+    <span class="demo">Demo feita pela Próxima IA</span>
+  </div>
+</footer>
+
+<div id="ck" role="dialog" aria-label="Aviso de cookies">
+  <p><b>Cookies e privacidade.</b> Esta página usa apenas armazenamento local para lembrar sua escolha. Nenhum dado é enviado a terceiros (LGPD).</p>
+  <div class="row">
+    <button class="ok" id="ckOk">Aceitar</button>
+    <button id="ckNo">Recusar</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // reveal on scroll
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); }});
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // gallery cells drift at different speeds on scroll (hero gallery scroll animation)
+  var cells=document.querySelectorAll('.gcell');
+  if(!reduced){
+    var ticking=false;
+    window.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){
+        var y=window.scrollY;
+        if(y<window.innerHeight*1.5){
+          cells.forEach(function(c){
+            var s=parseFloat(c.dataset.speed||'0.15');
+            c.style.transform='translateY('+(y*s)+'px) scale('+Math.max(.9,1-y*0.00012)+')';
+          });
+        }
+        ticking=false;
+      });
+    },{passive:true});
+  }
+
+  // marquee loop
+  var mq=document.getElementById('mq'); mq.innerHTML+=mq.innerHTML;
+
+  // cookie banner
+  var ck=document.getElementById('ck');
+  try{ if(!localStorage.getItem('vt-cookie')){ setTimeout(function(){ ck.classList.add('show'); },1600); } }
+  catch(e){ setTimeout(function(){ ck.classList.add('show'); },1600); }
+  function pick(v){ try{ localStorage.setItem('vt-cookie',v); }catch(e){} ck.classList.remove('show'); }
+  document.getElementById('ckOk').onclick=function(){pick('aceito')};
+  document.getElementById('ckNo').onclick=function(){pick('recusado')};
+})();
+</script>
+</body>
+</html>
