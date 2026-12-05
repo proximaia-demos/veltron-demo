@@ -225,12 +225,12 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;background:var(--bg
 
 
 <!-- GIRO (scroll pinado) -->
-<section class="pin" id="giro" style="--pin-accent:#3D8BFF;--pin-bg1:#04060C;--pin-bg2:#081226">
+<section class="pin" id="giro" data-frames="img/m15-r1.webp|img/m15-r2.webp|img/m15-r3.webp|img/m15-r4.webp" style="--pin-accent:#3D8BFF;--pin-bg1:#04060C;--pin-bg2:#081226">
   <div class="pin-stage">
     <div class="pin-grid" aria-hidden="true"></div>
     <div class="pin-glow" aria-hidden="true"></div>
     <span class="pin-tag">Encare a M15</span>
-    <div class="pin-prod"><img src="img/m15-1.webp" alt="TANK M15, moto elétrica da Veltron" loading="lazy"></div>
+    <div class="pin-prod"><img src="img/m15-r1.webp" alt="TANK M15, moto elétrica da Veltron" loading="lazy"></div>
     <div class="pin-step s1"><h3>Painel <em>digital</em></h3><p>Carenagem cinza com detalhes em preto e farol em LED.</p></div>
     <div class="pin-step s2"><h3>Boleto em até <em>36x</em></h3><p>Facilidade de pagamento direto com a loja.</p></div>
     <div class="pin-step s3"><h3>Sem <em>gasolina</em></h3><p>Economia todos os dias, sem posto.</p></div>
@@ -434,7 +434,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;background:var(--bg
     var p=clamp(-r.top/total,0,1);
     // product crosses the stage: left -> center -> right, with tilt + subtle scale
     var x=(p*2-1)*38;            // -38vw .. +38vw
-    var rot=(p*2-1)*14;          // -14deg .. +14deg
+    var rot=(frames.length?5:14)*(p*2-1); // tilt; softer when frame-scrubbing
     var sc=1+Math.sin(p*Math.PI)*0.12;
     prod.style.transform='translateX('+x+'vw) rotate('+rot+'deg) scale('+sc+')';
     if(bar) bar.style.width=(p*100)+'%';
